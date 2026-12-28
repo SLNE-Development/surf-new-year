@@ -10,7 +10,7 @@ jobs:
   build:
     uses: SLNE-Development/surf-workflows/.github/workflows/build-publish-release-gradle.yml@master
     with:
-      # Nothing is published if a test fails.
+      # No Maven artifact or GitHub release is published if a test fails. docker-image.yml runs the tests itself.
       pre-build-command: ./gradlew check
       modules: "surf-new-year-paper-*-all.jar;surf-new-year-microservice-*-all.jar"
     secrets: inherit
