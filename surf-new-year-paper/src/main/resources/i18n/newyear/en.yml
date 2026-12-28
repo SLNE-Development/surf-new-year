@@ -1,0 +1,50 @@
+# Texts of surf-new-year (English). Format: surf-core docs/translations.md §4.
+
+newyear.common.error: '<error-prefix/><error>Something went wrong. Please try again later.</error>'
+newyear.common.unavailable: '<error-prefix/><error>The new year system is not reachable right now. Please try again later.</error>'
+
+# Midnight
+newyear.midnight.title: '<primary><bold>✦ Happy New Year {year}! ✦</bold></primary>'
+newyear.midnight.thanks: '<info>Thank you for being here last year and for building, laughing and playing with us.</info>'
+newyear.midnight.wishes: '<info>We wish you and your family good luck, health and a wonderful new year with many great moments on the server!</info>'
+newyear.midnight.shulker: '<info>Do you have your </info><var>new year shulker</var><info> yet? Visit the new year NPC!</info>'
+newyear.midnight.signature: '<spacer>Your </spacer><primary>server team</primary>'
+
+# Claiming
+newyear.claim.success: '<success-prefix/><success>You received your new year shulker. Enjoy!</success>'
+newyear.claim.already-claimed: '<error-prefix/><error>You already claimed your new year shulker.</error>'
+newyear.claim.not-open: '<error-prefix/><error>The new year shulker cannot be claimed yet.</error>'
+newyear.claim.not-open-until: '<error-prefix/><error>The new year shulker can be claimed from </error><var>{date}</var><error> on.</error>'
+newyear.claim.ended: '<error-prefix/><error>The new year shulker can no longer be claimed.</error>'
+newyear.claim.no-space: '<error-prefix/><error>You need a free inventory slot for the new year shulker.</error>'
+newyear.claim.pending: '<info-prefix/><info>Your new year shulker is on its way. You get it on this server as soon as the system answers again.</info>'
+newyear.claim.not-configured: '<error-prefix/><error>The new year shulker is not available right now. Please contact the server team.</error>'
+
+# Shulker
+newyear.shulker.name: '<primary><bold>✦ New Year Shulker {year} ✦</bold></primary>'
+newyear.shulker.lore: '<spacer>The server team wishes you a happy new year!</spacer>'
+
+# Commands
+newyear.command.date.invalid: '<error-prefix/><error>Invalid date ''{input}''. Example: {example}</error>'
+newyear.command.date.end-not-after-start: '<error-prefix/><error>The end must be after the start. Nothing was changed.</error>'
+newyear.command.start.set: '<success-prefix/><success>The shulker can be claimed from </success><var>{date}</var><success> on (season </success><var>{season}</var><success>).</success>'
+newyear.command.end.set: '<success-prefix/><success>The shulker can be claimed until </success><var>{date}</var><success>.</success>'
+newyear.command.end.set-passed: '<warning-prefix/><warning>The end date </warning><var>{date}</var><warning> has already passed: from now on nobody can claim the shulker.</warning>'
+newyear.command.end.cleared: '<success-prefix/><success>The end date was removed.</success>'
+newyear.command.npc.linked: '<success-prefix/><success>The new year shulker can now be claimed at the NPC </success><var>{npc}</var><success>.</success>'
+newyear.command.npc.unlinked: '<success-prefix/><success>The new year shulker can no longer be claimed at the NPC </success><var>{npc}</var><success>.</success>'
+newyear.command.npc.unknown: '<error-prefix/><error>There is no NPC </error><var>{npc}</var><error>. Create it with surf-npc first.</error>'
+newyear.command.npc.already-linked: '<info-prefix/><info>The NPC </info><var>{npc}</var><info> is already linked.</info>'
+newyear.command.npc.not-linked: '<error-prefix/><error>The NPC </error><var>{npc}</var><error> is not linked.</error>'
+newyear.command.reload.success: '<success-prefix/><success>The config was reloaded.</success>'
+newyear.command.reload.failed: '<error-prefix/><error>The config could not be loaded, the previous one stays active. See the console for details.</error>'
+newyear.command.info.phase-not-open: '<key>Status: </key><var>not open yet</var>'
+newyear.command.info.phase-open: '<key>Status: </key><success>open</success>'
+newyear.command.info.phase-ended: '<key>Status: </key><warning>over</warning>'
+newyear.command.info.start: '<key>Start: </key><var>{date}</var>'
+newyear.command.info.end: '<key>End: </key><var>{date}</var>'
+newyear.command.info.end-none: '<key>End: </key><var>none</var>'
+newyear.command.info.claims: '<key>Claimed in season {season}: </key><var>{count}</var>'
+newyear.command.info.npc: '<key>NPCs: </key><var>{npcs}</var>'
+newyear.command.info.npc-none: '<key>NPCs: </key><var>none</var>'
+newyear.command.info.problem: '<warning-prefix/><warning>Config problem, nobody can claim: </warning><var>{problem}</var>'
