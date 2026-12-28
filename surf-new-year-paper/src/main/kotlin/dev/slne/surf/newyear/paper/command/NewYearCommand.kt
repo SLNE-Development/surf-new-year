@@ -102,7 +102,7 @@ private suspend fun Audience.setEnd(input: String) {
 
 /** The schedule after [change]; null if it failed, which is reported. */
 private suspend fun Audience.changeDate(change: suspend () -> SetDateResult): ClaimSchedule? {
-    val outcome = rpcCall(change)
+    val outcome = rpcCall(block = change)
     if (outcome !is RpcOutcome.Ok) {
         sendTranslated("newyear.common.unavailable")
         return null

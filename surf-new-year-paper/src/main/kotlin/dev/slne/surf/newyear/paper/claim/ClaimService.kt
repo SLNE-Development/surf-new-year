@@ -48,6 +48,9 @@ object ClaimService {
     /** Ids of the claims being carried out right now. */
     private val running = ConcurrentHashMap.newKeySet<UUID>()
 
+    /** Players whose click is being handled, so further clicks do nothing meanwhile. */
+    private val claiming = ConcurrentHashMap.newKeySet<UUID>()
+
     /** Set while the plugin stops: nothing can be scheduled on a player's thread anymore. */
     @Volatile
     private var stopping = false
@@ -77,8 +80,17 @@ object ClaimService {
         Bukkit.getOnlinePlayers().forEach { handOut(it) }
     }
 
-    /** Claims the shulker for [player], or tells them why they cannot have it. */
+    /** Claims the shulker for [player], or tells them why they cannot have it. Does nothing while it already runs. */
     suspend fun claim(player: Player) {
+        if (!claiming.add(player.uniqueId)) return
+        try {
+            claimNow(player)
+        } finally {
+            claiming.remove(player.uniqueId)
+        }
+    }
+
+    private suspend fun claimNow(player: Player) {
         if (journal.of(player.uniqueId).isNotEmpty()) {
             player.runOnThread { continueClaim(player) }
             return

@@ -12,6 +12,7 @@ import kotlin.test.assertFailsWith
 import kotlin.test.assertIs
 import kotlin.test.assertSame
 import kotlin.time.Duration.Companion.milliseconds
+import kotlin.time.Duration.Companion.seconds
 
 /** Verifies that [rpcCall] turns failures into [RpcOutcome.Unavailable] without hiding cancellation. */
 class RpcCallTest {
@@ -35,6 +36,13 @@ class RpcCallTest {
         val outcome = rpcCall<Int> { throw TimeoutException("no answer") }
         assertIs<RpcOutcome.Unavailable>(outcome)
         Unit // JUnit only runs test methods that return Unit
+    }
+
+    @Test
+    fun `a call without an answer gives Unavailable after the timeout`() = runBlocking {
+        val outcome = withTimeout(5.seconds) { rpcCall<Int>(timeout = 10.milliseconds) { awaitCancellation() } }
+        assertIs<RpcOutcome.Unavailable>(outcome)
+        Unit
     }
 
     @Test
