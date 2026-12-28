@@ -36,7 +36,8 @@ Permissions: `surf.newyear.command.newyear`, plus `.info`, `.npc`, `.start`, `.e
 | `/newyear preview` | Shows only you the midnight message and launches the three rockets at you |
 | `/newyear reload` | Reloads the config |
 
-Each player can claim once per season, the year of the start. For the next season set the new end first, then
+Each player can claim once per season, the new year being celebrated: starts on 2026-12-31 and
+2027-01-01 both belong to season 2027. For the next season set the new end first, then
 `/newyear start 2027-12-31T00:00`. Message and rockets come every January 1st at 00:00, without any setup.
 
 ## Unfinished claims

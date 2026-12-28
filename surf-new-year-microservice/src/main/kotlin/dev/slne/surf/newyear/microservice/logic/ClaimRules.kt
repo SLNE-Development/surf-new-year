@@ -12,7 +12,8 @@ object ClaimRules {
     fun schedule(from: Instant, until: Instant?, now: Instant) = ClaimSchedule(
         from = from,
         until = until,
-        season = from.atZone(NewYearTime.ZONE).year,
+        // Half a year ahead, so starts shortly before and after midnight belong to the same new year.
+        season = from.atZone(NewYearTime.ZONE).plusMonths(6).year,
         phase = when {
             now < from -> ClaimPhase.NOT_OPEN
             until != null && now >= until -> ClaimPhase.ENDED

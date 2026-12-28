@@ -18,7 +18,7 @@ class JournalTest {
     @TempDir
     lateinit var directory: Path
 
-    private val entry = JournalEntry(UUID.randomUUID(), UUID.randomUUID(), "de", 2026)
+    private val entry = JournalEntry(UUID.randomUUID(), UUID.randomUUID(), "de", 2027)
     private val shulker = byteArrayOf(1, 2, 3)
 
     @Test
@@ -30,7 +30,7 @@ class JournalTest {
         assertEquals(entry.id, restored.id)
         assertEquals(entry.player, restored.player)
         assertEquals("de", restored.language)
-        assertEquals(2026, restored.season)
+        assertEquals(2027, restored.season)
     }
 
     @Test

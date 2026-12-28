@@ -29,7 +29,7 @@ object NewYearShulker {
 
     fun logProblems() = problems().forEach { log.atSevere().log("Nobody can claim the new year shulker: %s", it) }
 
-    /** The filled shulker with texts in [language], or null if the config has [problems]. */
+    /** The filled shulker for the new year [season] with texts in [language], or null if the config has [problems]. */
     fun create(language: String, season: Int): ItemStack? {
         val material = material() ?: return null
         val plan = plan()
@@ -42,9 +42,7 @@ object NewYearShulker {
             contents.forEachIndexed { slot, item -> state.inventory.setItem(slot, item) }
             meta.blockState = state
         }
-        // The new year the shulker celebrates, not the year claiming starts in.
-        val year = (season + 1).toString()
-        shulker.displayName { append(translate(language, "newyear.shulker.name", "year" to year)) }
+        shulker.displayName { append(translate(language, "newyear.shulker.name", "year" to season.toString())) }
         shulker.buildLore {
             emptyLine()
             line { append(translate(language, "newyear.shulker.lore")) }

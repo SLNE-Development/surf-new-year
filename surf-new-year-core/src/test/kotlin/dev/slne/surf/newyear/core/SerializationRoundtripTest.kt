@@ -26,7 +26,7 @@ class SerializationRoundtripTest {
     private inline fun <reified T> assertRoundtrip(value: T) =
         assertEquals(value, cbor.decodeFromByteArray<T>(cbor.encodeToByteArray(value)))
 
-    private val open = ClaimSchedule(NewYearTime.DEFAULT_START, null, 2026, ClaimPhase.OPEN)
+    private val open = ClaimSchedule(NewYearTime.DEFAULT_START, null, 2027, ClaimPhase.OPEN)
     private val ended = open.copy(until = Instant.parse("2027-01-06T23:00:00Z"), phase = ClaimPhase.ENDED)
 
     @Test

@@ -22,7 +22,7 @@ import kotlin.io.path.readText
  *
  * @property id also the operation id of the claim
  * @property language the shulker's texts are in
- * @property season the season shown on the shulker
+ * @property season the new year shown on the shulker
  */
 @Serializable
 class JournalEntry(

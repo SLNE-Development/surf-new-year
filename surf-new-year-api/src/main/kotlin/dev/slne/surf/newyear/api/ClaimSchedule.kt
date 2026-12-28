@@ -13,7 +13,8 @@ enum class ClaimPhase { NOT_OPEN, OPEN, ENDED }
  *
  * @property from start, inclusive
  * @property until end, exclusive; null for no end
- * @property season year of [from]; each player can claim once per season
+ * @property season the new year that is celebrated, e.g. 2027 for a start on 2026-12-31 or 2027-01-01; each player
+ * can claim once per season
  * @property phase decided by the microservice's clock
  */
 @Serializable

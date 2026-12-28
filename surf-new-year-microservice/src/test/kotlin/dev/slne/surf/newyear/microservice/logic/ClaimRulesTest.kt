@@ -34,10 +34,13 @@ class ClaimRulesTest {
     }
 
     @Test
-    fun `the season is the year of the start in Berlin and stays the same after midnight`() {
-        assertEquals(2026, ClaimRules.schedule(start, end, end).season)
-        // Still 2026 in UTC, already 2027 in Berlin
-        assertEquals(2027, ClaimRules.schedule(Instant.parse("2026-12-31T23:00:00Z"), null, end).season)
+    fun `the season is the new year that is celebrated, for a start before and after midnight`() {
+        fun season(start: String) = ClaimRules.schedule(Instant.parse(start), null, end).season
+
+        // Midnight in Berlin is 23:00 UTC of the day before.
+        assertEquals(2027, season("2026-12-30T23:00:00Z"))
+        assertEquals(2027, season("2026-12-31T23:00:00Z"))
+        assertEquals(2028, season("2027-12-30T23:00:00Z"))
     }
 
     @Test
