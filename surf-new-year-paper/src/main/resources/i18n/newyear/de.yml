@@ -1,0 +1,50 @@
+# Texts of surf-new-year (German). Format: surf-core docs/translations.md §4.
+
+newyear.common.error: '<error-prefix/><error>Da ist etwas schiefgelaufen. Bitte versuche es später erneut.</error>'
+newyear.common.unavailable: '<error-prefix/><error>Das Neujahrs-System ist gerade nicht erreichbar. Bitte versuche es später erneut.</error>'
+
+# Midnight
+newyear.midnight.title: '<primary><bold>✦ Frohes neues Jahr {year}! ✦</bold></primary>'
+newyear.midnight.review: '<info>Wieder liegt ein Jahr hinter uns! Begonnen hat es mit dem One-Block-Event und dem Start unseres Survival-Servers. Seitdem gab es Höhen und Tiefen, doch wir hoffen, dass ihr eine schöne Zeit bei uns hattet. Wir freuen uns darauf, auch im neuen Jahr gemeinsam mit euch Neues zu erleben und viele tolle Erinnerungen zu sammeln.</info>'
+newyear.midnight.wishes: '<info>Genießt die Tage und startet glücklich und gesund ins neue Jahr!</info>'
+newyear.midnight.shulker: '<info>Habt ihr eure </info><var>Neujahrs-Shulker</var><info> schon? Schaut beim Neujahrs-NPC vorbei!</info>'
+newyear.midnight.signature: '<spacer>Euer </spacer><primary>Server-Team</primary>'
+
+# Claiming
+newyear.claim.success: '<success-prefix/><success>Du hast deine Neujahrs-Shulker erhalten. Viel Spaß damit!</success>'
+newyear.claim.already-claimed: '<error-prefix/><error>Du hast deine Neujahrs-Shulker schon abgeholt.</error>'
+newyear.claim.not-open: '<error-prefix/><error>Die Neujahrs-Shulker kann noch nicht abgeholt werden.</error>'
+newyear.claim.not-open-until: '<error-prefix/><error>Die Neujahrs-Shulker kann erst ab </error><var>{date}</var><error> abgeholt werden.</error>'
+newyear.claim.ended: '<error-prefix/><error>Die Neujahrs-Shulker kann nicht mehr abgeholt werden.</error>'
+newyear.claim.no-space: '<error-prefix/><error>Du brauchst einen freien Platz im Inventar für die Neujahrs-Shulker.</error>'
+newyear.claim.pending: '<info-prefix/><info>Deine Neujahrs-Shulker ist unterwegs. Du bekommst sie auf diesem Server, sobald das System wieder antwortet.</info>'
+newyear.claim.not-configured: '<error-prefix/><error>Die Neujahrs-Shulker ist gerade nicht verfügbar. Bitte melde dich beim Serverteam.</error>'
+
+# Shulker
+newyear.shulker.name: '<primary><bold>✦ Neujahrs-Shulker {year} ✦</bold></primary>'
+newyear.shulker.lore: '<spacer>Frohes neues Jahr wünscht das Serverteam!</spacer>'
+
+# Commands
+newyear.command.date.invalid: '<error-prefix/><error>Ungültiges Datum ''{input}''. Beispiel: {example}</error>'
+newyear.command.date.end-not-after-start: '<error-prefix/><error>Das Ende muss nach dem Start liegen. Es wurde nichts geändert.</error>'
+newyear.command.start.set: '<success-prefix/><success>Die Shulker kann ab </success><var>{date}</var><success> abgeholt werden (Saison </success><var>{season}</var><success>).</success>'
+newyear.command.end.set: '<success-prefix/><success>Die Shulker kann bis </success><var>{date}</var><success> abgeholt werden.</success>'
+newyear.command.end.set-passed: '<warning-prefix/><warning>Das Enddatum </warning><var>{date}</var><warning> liegt in der Vergangenheit: Ab sofort kann niemand mehr die Shulker abholen.</warning>'
+newyear.command.end.cleared: '<success-prefix/><success>Das Enddatum wurde entfernt.</success>'
+newyear.command.npc.linked: '<success-prefix/><success>Beim NPC </success><var>{npc}</var><success> kann jetzt die Neujahrs-Shulker abgeholt werden.</success>'
+newyear.command.npc.unlinked: '<success-prefix/><success>Beim NPC </success><var>{npc}</var><success> kann die Neujahrs-Shulker nicht mehr abgeholt werden.</success>'
+newyear.command.npc.unknown: '<error-prefix/><error>Einen NPC </error><var>{npc}</var><error> gibt es nicht. Lege ihn zuerst mit surf-npc an.</error>'
+newyear.command.npc.already-linked: '<info-prefix/><info>Der NPC </info><var>{npc}</var><info> ist schon verknüpft.</info>'
+newyear.command.npc.not-linked: '<error-prefix/><error>Der NPC </error><var>{npc}</var><error> ist nicht verknüpft.</error>'
+newyear.command.reload.success: '<success-prefix/><success>Die Config wurde neu geladen.</success>'
+newyear.command.reload.failed: '<error-prefix/><error>Die Config konnte nicht geladen werden, die bisherige bleibt aktiv. Details stehen in der Konsole.</error>'
+newyear.command.info.phase-not-open: '<key>Status: </key><var>noch nicht offen</var>'
+newyear.command.info.phase-open: '<key>Status: </key><success>offen</success>'
+newyear.command.info.phase-ended: '<key>Status: </key><warning>vorbei</warning>'
+newyear.command.info.start: '<key>Start: </key><var>{date}</var>'
+newyear.command.info.end: '<key>Ende: </key><var>{date}</var>'
+newyear.command.info.end-none: '<key>Ende: </key><var>keins</var>'
+newyear.command.info.claims: '<key>Abgeholt in Saison {season}: </key><var>{count}</var>'
+newyear.command.info.npc: '<key>NPCs: </key><var>{npcs}</var>'
+newyear.command.info.npc-none: '<key>NPCs: </key><var>keine</var>'
+newyear.command.info.problem: '<warning-prefix/><warning>Fehler in der Config, niemand kann abholen: </warning><var>{problem}</var>'
