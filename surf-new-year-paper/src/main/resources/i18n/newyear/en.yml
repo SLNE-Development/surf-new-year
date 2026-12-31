@@ -5,8 +5,8 @@ newyear.common.unavailable: '<error-prefix/><error>The new year system is not re
 
 # Midnight
 newyear.midnight.title: '<primary><bold>✦ Happy New Year {year}! ✦</bold></primary>'
-newyear.midnight.thanks: '<info>Thank you for being here last year and for building, laughing and playing with us.</info>'
-newyear.midnight.wishes: '<info>We wish you and your family good luck, health and a wonderful new year with many great moments on the server!</info>'
+newyear.midnight.review: '<info>Another year lies behind us! It began with the One-Block event and the launch of our survival server. Since then there have been ups and downs, but we hope you had a great time with us. We look forward to experiencing new things with you in the new year and collecting many wonderful memories.</info>'
+newyear.midnight.wishes: '<info>Enjoy the holidays and have a happy and healthy start into the new year!</info>'
 newyear.midnight.shulker: '<info>Do you have your </info><var>new year shulker</var><info> yet? Visit the new year NPC!</info>'
 newyear.midnight.signature: '<spacer>Your </spacer><primary>server team</primary>'
 

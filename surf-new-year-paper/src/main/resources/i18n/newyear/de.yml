@@ -5,10 +5,10 @@ newyear.common.unavailable: '<error-prefix/><error>Das Neujahrs-System ist gerad
 
 # Midnight
 newyear.midnight.title: '<primary><bold>✦ Frohes neues Jahr {year}! ✦</bold></primary>'
-newyear.midnight.thanks: '<info>Danke, dass du im letzten Jahr dabei warst, mit uns gebaut, gelacht und gespielt hast.</info>'
-newyear.midnight.wishes: '<info>Wir wünschen dir und deiner Familie viel Glück, Gesundheit und ein tolles neues Jahr mit vielen schönen Momenten auf dem Server!</info>'
-newyear.midnight.shulker: '<info>Hast du deine </info><var>Neujahrs-Shulker</var><info> schon? Schau beim Neujahrs-NPC vorbei!</info>'
-newyear.midnight.signature: '<spacer>Dein </spacer><primary>Serverteam</primary>'
+newyear.midnight.review: '<info>Wieder liegt ein Jahr hinter uns! Begonnen hat es mit dem One-Block-Event und dem Start unseres Survival-Servers. Seitdem gab es Höhen und Tiefen, doch wir hoffen, dass ihr eine schöne Zeit bei uns hattet. Wir freuen uns darauf, auch im neuen Jahr gemeinsam mit euch Neues zu erleben und viele tolle Erinnerungen zu sammeln.</info>'
+newyear.midnight.wishes: '<info>Genießt die Tage und startet glücklich und gesund ins neue Jahr!</info>'
+newyear.midnight.shulker: '<info>Habt ihr eure </info><var>Neujahrs-Shulker</var><info> schon? Schaut beim Neujahrs-NPC vorbei!</info>'
+newyear.midnight.signature: '<spacer>Euer </spacer><primary>Server-Team</primary>'
 
 # Claiming
 newyear.claim.success: '<success-prefix/><success>Du hast deine Neujahrs-Shulker erhalten. Viel Spaß damit!</success>'

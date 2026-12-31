@@ -1,7 +1,8 @@
 # surf-new-year
 
 New year plugin for the network. From New Year's Eve on, players claim a shulker with Nexo items at an NPC.
-At the turn of the year everyone gets a message from the server team and three harmless firework rockets.
+At the turn of the year everyone gets a message from the server team and three harmless firework rockets. Players
+who were not online then get both when they join on January 1st or 2nd.
 
 ## Setup
 
@@ -38,7 +39,9 @@ Permissions: `surf.newyear.command.newyear`, plus `.info`, `.npc`, `.start`, `.e
 
 Each player can claim once per season, the new year being celebrated: starts on 2026-12-31 and
 2027-01-01 both belong to season 2027. For the next season set the new end first, then
-`/newyear start 2027-12-31T00:00`. Message and rockets come every January 1st at 00:00, without any setup.
+`/newyear start 2027-12-31T00:00`. Message and rockets come every January 1st at 00:00, without any setup, once per
+player and server. The text
+looks back on 2026: update `newyear.midnight.*` in both translation files before the next turn of the year.
 
 ## Unfinished claims
 
