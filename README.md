@@ -2,7 +2,7 @@
 
 New year plugin for the network. From New Year's Eve on, players claim a shulker with Nexo items at an NPC.
 At the turn of the year everyone gets a message from the server team and three harmless firework rockets. Players
-who were not online then get both when they join on January 1st or 2nd.
+who were not online then get both when they join on January 1st.
 
 ## Setup
 

@@ -12,7 +12,7 @@ import org.bukkit.plugin.java.JavaPlugin
 
 /**
  * Paper entry point of surf-new-year. Players claim a shulker with Nexo items at an NPC, and at the turn of
- * the year, or when joining on January 1st or 2nd, everyone gets a message and firework rockets. The claims live in the new year microservice,
+ * the year, or when joining on January 1st, everyone gets a message and firework rockets. The claims live in the new year microservice,
  * which the plugin reaches through RabbitMQ.
  */
 class PaperMain : SuspendingJavaPlugin() {

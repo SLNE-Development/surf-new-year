@@ -17,9 +17,9 @@ object NewYearCalendar {
     /** The year that begins at or began before [instant]. */
     fun yearOf(instant: Instant): Int = instant.atZone(NewYearTime.ZONE).year
 
-    /** The new year to greet joining players with at [instant]: only on January 1st and 2nd, otherwise null. */
+    /** The new year to greet joining players with at [instant]: only on January 1st, otherwise null. */
     fun greetingYear(instant: Instant): Int? {
         val date = instant.atZone(NewYearTime.ZONE)
-        return date.year.takeIf { date.month == Month.JANUARY && date.dayOfMonth <= 2 }
+        return date.year.takeIf { date.month == Month.JANUARY && date.dayOfMonth == 1 }
     }
 }
