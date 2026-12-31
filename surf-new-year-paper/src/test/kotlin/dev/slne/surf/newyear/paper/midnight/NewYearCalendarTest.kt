@@ -22,12 +22,12 @@ class NewYearCalendarTest {
     }
 
     @Test
-    fun `the new year is greeted on January 1st and 2nd in Berlin`() {
-        val january3rd = Instant.parse("2027-01-02T23:00:00Z")
+    fun `the new year is greeted only on January 1st in Berlin`() {
+        val january2nd = Instant.parse("2027-01-01T23:00:00Z")
 
         assertEquals(null, NewYearCalendar.greetingYear(newYear2027.minusMillis(1)))
         assertEquals(2027, NewYearCalendar.greetingYear(newYear2027))
-        assertEquals(2027, NewYearCalendar.greetingYear(january3rd.minusMillis(1)))
-        assertEquals(null, NewYearCalendar.greetingYear(january3rd))
+        assertEquals(2027, NewYearCalendar.greetingYear(january2nd.minusMillis(1)))
+        assertEquals(null, NewYearCalendar.greetingYear(january2nd))
     }
 }
